@@ -1,0 +1,8 @@
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+data/
+artifacts/
+results/
+*.wav
+!demo/*.wav

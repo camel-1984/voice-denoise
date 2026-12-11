@@ -1,0 +1,33 @@
+{
+  "seed": 42,
+  "epochs": 5,
+  "batch_size": 256,
+  "learning_rate": 0.001,
+  "optimizer": "adam",
+  "snrs": [
+    -5,
+    0,
+    5,
+    10,
+    15
+  ],
+  "noise": {
+    "families": [
+      "white",
+      "hum",
+      "impulses"
+    ]
+  },
+  "stft": {
+    "n_fft": 512,
+    "hop_length": 128
+  },
+  "torch_threads": 2,
+  "device": "cpu",
+  "shuffle_frames": false,
+  "architecture": "ffn",
+  "hidden_sizes": [
+    256,
+    128
+  ]
+}
